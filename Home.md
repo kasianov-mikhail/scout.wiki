@@ -36,8 +36,6 @@ targets: [
 ]
 ```
 
-After updating your `Package.swift` file, run `swift build` to fetch and integrate the Scout package into your project.
-
 ### Configure Scout
 
 Update Scout's configuration to include your CloudKit container identifier and any necessary authentication details.
