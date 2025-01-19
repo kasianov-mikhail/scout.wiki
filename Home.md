@@ -46,7 +46,11 @@ import Logging
 
 let container = CKContainer(identifier: "YOUR_CONTAINER_ID")
 
-LoggingSystem.bootstrap { label in
-    CKLogHandler(label: label, container: container)
+func application(
+    _ application: UIApplication,
+    didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]? = nil
+) -> Bool {
+    try? Scout.setup(container: container)
+    return true
 }
 ```
