@@ -21,7 +21,7 @@ To install Scout using Swift Package Manager, add the following dependency to yo
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/kasianov-mikhail/scout.git", from: "1.0.0")
+    .package(url: "https://github.com/kasianov-mikhail/scout.git", from: "2.0.0")
 ]
 ```
 
